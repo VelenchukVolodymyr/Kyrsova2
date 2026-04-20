@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Visualizer</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- бібліотеки -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+</head>
+
+<body>
+
+<header>
+  <nav class="navbar">
+    <div class="logo" id="logo">🚥</div>
+
+    <div class="tooltip" id="tooltip">
+      <img src="https://upload.wikimedia.org/wikipedia/en/8/82/Lightning_McQueen.png">
+      <p>Автор: Веленчук Володимир<br>Студент групи №311</p>
+    </div>
+
+    <ul>
+      <li><a href="#">Головна</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+<!-- 🔥 ЗАМІНА filters -->
+<section class="filters">
+  <button onclick="setCategory('date')">Дата</button>
+  <button onclick="setCategory('text')">Текст</button>
+  <button onclick="setCategory('2d')">2D</button>
+  <button onclick="setCategory('3d')">3D</button>
+</section>
+
+<!-- ⚙️ ПІДПАНЕЛЬ -->
+<section id="subpanel" class="filters">
+  <!-- генерується JS -->
+</section>
+
+<!-- 🪟 ЗАМІНА card-container -->
+<section id="workspace" class="card-container">
+  <!-- тут будуть результати -->
+</section>
+
+<!-- ❌ прибрали load-more (не потрібен) -->
+<!-- <button id="load-more">Завантажити ще</button> -->
+
+</main>
+
+<div id="subscription-popup" class="popup">
+  <p>Підпишіться на оновлення!</p>
+  <button id="accept-subscription">Підписатися</button>
+  <button id="decline-subscription">Ні, дякую</button>
+</div>
+
+<script src="main.js"></script>
+
+</body>
+</html>
